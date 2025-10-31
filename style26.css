@@ -1,0 +1,27 @@
+css
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.ike{
+    color: #560fef;
+    font-style: italic;
+}
+#nami{background-color: #c0b34e;}
+.box{background-color: rgb(158, 144, 127);
+   border: 90px; 
+   font-size: medium;
+}
+.my{
+    margin: 30px;
+    background-color: #0fef4b;
+    padding: 10px;
+}
+.dan{
+ width:30px ; 
+ height :20px ; 
+ background-color: #560fef; 
+ font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+ font-size: larger;
+}

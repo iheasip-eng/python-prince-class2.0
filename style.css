@@ -1,0 +1,17 @@
+css
+.p{background-color: blueviolet;}
+.manual{
+    width: 400px;
+    height: 200px;
+    background-color: blue;
+    columns: aliceblue;
+}
+#meat{
+color: #000;
+width: 300px;
+border-radius: 40%;
+}
+div p{color: #a11919;    
+}
+h2,h3,h4{color: #1b0fc9;}
+.button:hover{color: #c20918;background-color: #000;transition: 1s;}
